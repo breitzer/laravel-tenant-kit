@@ -1,0 +1,32 @@
+{
+    "name": "breitzer/laravel-tenant-kit",
+    "description": "Lightweight multi-tenancy scaffold for Laravel — middleware, artisan commands, tenant resolution",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "breitzer",
+            "homepage": "https://github.com/breitzer"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/console": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Breitzer\\TenantKit\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Breitzer\\TenantKit\\TenantKitServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
